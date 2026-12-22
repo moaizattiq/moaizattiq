@@ -16,8 +16,8 @@ jobs:
         with:
           github_user_name: moaizattiq
           outputs: |
-            dist/snake.svg
-            dist/snake-dark.svg?palette=github-dark
+            dist/snake.svg?color_snake=#c2502e&color_dots=#ebedf0,#f7e3ae,#f2c14e,#d9a32f,#a87a14
+            dist/snake-dark.svg?color_snake=#ff7a55&color_dots=#1c2026,#5a4616,#8f6d1c,#d0a032,#f2c14e
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
