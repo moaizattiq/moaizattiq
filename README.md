@@ -1,43 +1,27 @@
-<a href="https://github.com/moaizattiq">
-  <img src="assets/header.svg?v=2" width="100%" alt="Moaiz Attiq — CS @ UT Dallas — open to Summer 2027 SWE internships" />
-</a>
+<img src="assets/header.svg" width="100%" alt="Moaiz Attiq. Computer science at UT Dallas, class of 2029. I build software and machine learning projects." />
 
-<p align="center">
-  <a href="https://github.com/moaizattiq">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1100&color=FF7A45&center=true&vCenter=true&width=720&lines=I+build+things+from+scratch%2C+then+measure+them.;Hand-built+BM25+search%3A+35%C3%97+faster+than+Postgres.;Open+to+Summer+2027+SWE+internships." alt="Typing intro" />
-  </a>
-</p>
+[LinkedIn](https://www.linkedin.com/in/moaiz-attiq)
 
-<p align="center">
-  <a href="https://linkedin.com/in/moaiz-attiq"><img src="https://img.shields.io/badge/LinkedIn-moaiz--attiq-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://www.one-flow.us"><img src="https://img.shields.io/badge/Live-OneFlow-ff7a45?style=for-the-badge&logo=vercel&logoColor=white" alt="OneFlow live" /></a>
-  <a href="https://trail-search-pi.vercel.app"><img src="https://img.shields.io/badge/Live-Trail_Search-7dd3fc?style=for-the-badge&logo=vercel&logoColor=0b1020" alt="Trail Search live" /></a>
-</p>
+<br>
 
-<img src="assets/terminal.svg?v=2" width="100%" alt="Terminal: whoami, what I'm doing now, wins" />
+<a href="https://github.com/UTDallasEPICS/vets4war"><img src="assets/vets4warriors.svg" width="100%" alt="Vets4Warriors: forecast bias by hour, before and after tuning. At 6 a.m. it fell from 13.4 to 6.2 percent." /></a>
 
-## 🚀 Featured work
+I led the UT Dallas team, sponsored by Verizon, that built this for a phone line where veterans talk to veterans. It learned from 388,588 past calls, and its daily forecast was off by 9.3% on average over 104 backtested weeks. Python, LightGBM, Nuxt, TypeScript, Docker, AWS. [Code](https://github.com/UTDallasEPICS/vets4war)
 
-<p align="center">
-  <a href="https://github.com/moaizattiq/oneflow"><img src="assets/card-oneflow.svg?v=2" width="49%" alt="OneFlow" /></a>
-  <a href="https://github.com/moaizattiq/trail-search"><img src="assets/card-trail-search.svg?v=2" width="49%" alt="Trail Search" /></a>
-  <a href="https://github.com/UTDallasEPICS/vets4war"><img src="assets/card-vets4war.svg?v=2" width="49%" alt="Vets4Warriors Forecast" /></a>
-  <a href="https://github.com/moaizattiq/sentinel-live"><img src="assets/card-sentinel-live.svg?v=2" width="49%" alt="Sentinel Live" /></a>
-  <a href="https://github.com/moaizattiq/elephantvoices-audio-cleaner"><img src="assets/card-elephantvoices.svg?v=2" width="49%" alt="ElephantVoices audio cleaner" /></a>
-  <a href="https://github.com/UTDallasEPICS/wwm-impact-crm"><img src="assets/card-wwm-crm.svg?v=2" width="49%" alt="Walk With Me CRM" /></a>
-</p>
+<br>
 
-## 🧰 Toolbox
+<a href="https://www.one-flow.us"><img src="assets/oneflow.svg" width="100%" alt="OneFlow: projected net worth over 24 months for a sample customer. Buying the car ends 8,958 dollars ahead of handing it back." /></a>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,cpp,java,ts,js,html,css,bash&perline=8" alt="Languages" /><br/><br/>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,nuxtjs,nodejs,fastapi,pytorch&perline=8" alt="Frameworks" /><br/><br/>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,sqlite,supabase,docker,githubactions,vercel,linux,git,vscode&perline=10" alt="Data and tools" />
-</p>
+Four of us built it in 24 hours. Plain tested code does all the money math, and the language model only explains the result. TypeScript, Next.js, PostgreSQL. [Try it](https://www.one-flow.us) or read the [code](https://github.com/moaizattiq/oneflow).
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/moaizattiq/moaizattiq/output/snake-dark.svg" />
-  <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/moaizattiq/moaizattiq/output/snake.svg" width="100%" />
-</picture>
+<br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff7a45,100:7dd3fc&height=110&section=footer" width="100%" alt="" />
+<a href="https://trail-search-pi.vercel.app"><img src="assets/trail-search.svg" width="100%" alt="Trail Search: of 390 reports, 4 matched the word wildflower at first and 21 after adding a stemmer." /></a>
+
+Search it for "snow on the pass" and it ranks real trip reports with BM25. Python, FastAPI, React. [Try it](https://trail-search-pi.vercel.app) or read the [code](https://github.com/moaizattiq/trail-search).
+
+<br>
+
+<a href="https://github.com/moaizattiq/elephantvoices-audio-cleaner"><img src="assets/elephantclear.svg" width="100%" alt="ElephantClear: when each of the 212 labeled elephant calls happens, one row per recording." /></a>
+
+It looks at pitch, harmonics and how steady the pitch is, and a PyTorch U-Net removes engine noise. Python, PyTorch, librosa. [Code](https://github.com/moaizattiq/elephantvoices-audio-cleaner)
