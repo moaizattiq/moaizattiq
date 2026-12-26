@@ -1,7 +1,5 @@
 <a name="p1"><img src="assets/hero.svg" width="100%" alt="Moaiz Attiq. Computer science at UT Dallas. I build software and machine learning projects." /></a>
 
-<p align="center">I'm a computer science student at UT Dallas, looking for a Summer 2027 software or AI internship.</p>
-
 <p align="center">
   <a href="https://www.linkedin.com/in/moaiz-attiq"><img src="https://img.shields.io/badge/LinkedIn-f2c14e?style=for-the-badge&logo=linkedin&logoColor=black" alt="LinkedIn" /></a>
 </p>
