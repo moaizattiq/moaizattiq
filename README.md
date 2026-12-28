@@ -7,9 +7,9 @@
 ## Featured work
 
 <p align="center">
-  <a name="p2"><img src="assets/card-vets4war-wide.svg?v=8" width="98.6%" alt="Vets4Warriors: 6 a.m. forecast bias fell from 13.4 to 6.2 percent" /></a>
+  <a name="p2"><img src="assets/card-vets4war-wide-2.svg" width="98.6%" alt="Vets4Warriors: 6 a.m. forecast bias fell from 13.4 to 6.2 percent" /></a>
   <br/>
-  <a href="https://github.com/UTDallasEPICS/vets4war"><img src="assets/btn-vets4war-code-wide.svg?v=2" width="98.6%" alt="Vets4Warriors code" /></a>
+  <a href="https://github.com/UTDallasEPICS/vets4war"><img src="assets/btn-vets4war-code-wide-2.svg" width="98.6%" alt="Vets4Warriors code" /></a>
 </p>
 
 <p align="center">
@@ -24,7 +24,7 @@
 
 <p align="center">
   <a name="p5"><img src="assets/card-elephantclear-2.svg" width="49%" alt="ElephantClear: 212 labeled elephant calls" /></a>
-  <a name="p7"><img src="assets/card-clean-title.svg?v=2" width="49%" alt="Clean Title: 187 messy sample rows became 120 houses, 105 ready and 15 waiting for a person" /></a>
+  <a name="p7"><img src="assets/card-clean-title-2.svg" width="49%" alt="Clean Title: 187 messy sample rows became 120 houses, 105 ready and 15 waiting for a person" /></a>
   <br/>
   <a href="https://github.com/moaizattiq/elephantvoices-audio-cleaner"><img src="assets/btn-elephant-code-2.svg" width="49%" alt="ElephantClear code" /></a>
   <a href="https://clean-title.vercel.app"><img src="assets/btn-clean-title-try-2.svg" width="24.2%" alt="Try Clean Title" /></a>
